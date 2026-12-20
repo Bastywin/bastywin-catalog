@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "updated": "2026-12-20",
+  "embedding": {
+    "id": "bastywin-bge-m3",
+    "name": "bge-m3 (search)",
+    "file": "bge-m3-q8_0.gguf",
+    "url": "https://ai.bastyon.mobi/dl/bge-m3-q8_0.gguf",
+    "pooling": "cls",
+    "size": 634553760,
+    "sha256": "aa473d51f451a22f0fcf39ba3330c14bed38a385712b1113440f69df4047a173"
+  },
+  "models": [
+    {
+      "id": "gemma-4-e2b-abliterated",
+      "name": "Gemma 4 E2B",
+      "rank": 1,
+      "tier": "weak",
+      "moe": false,
+      "kv_gb_32k": 0.5,
+      "context": 32768,
+      "abliterated": true,
+      "source": "https://huggingface.co/huihui-ai/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-GGUF",
+      "description": {
+        "en": "Small and quick. For laptops and computers with 8 GB of memory.",
+        "ru": "Маленькая и быстрая. Для ноутбуков и компьютеров с 8 ГБ памяти."
+      },
+      "default_quant": "Q4_K",
+      "quants": [
+        {
+          "name": "Q4_K",
+          "file": "Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+          "size": 3416118240,
+          "sha256": "6bc1f421ba870b01a2efbb6904a28bda0ae3ccde57b18eb5e9203c3db05effe9",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-GGUF/resolve/main/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf"
+        }
+      ]
+    },
+    {
+      "id": "gemma-4-e4b-abliterated",
+      "name": "Gemma 4 E4B",
+      "rank": 2,
+      "tier": "medium",
+      "moe": false,
+      "kv_gb_32k": 0.8,
+      "context": 32768,
+      "abliterated": true,
+      "source": "https://huggingface.co/DuoNeural/Gemma-4-E4B-Abliterated-GGUF",
+      "description": {
+        "en": "Balanced quality and speed for 12-16 GB computers.",
+        "ru": "Баланс качества и скорости для компьютеров с 12–16 ГБ памяти."
+      },
+      "default_quant": "Q4_K_M",
+      "quants": [
+        {
+          "name": "Q4_K_M",
+          "file": "Gemma-4-E4B-Abliterated.Q4_K_M.gguf",
+          "size": 5335285472,
+          "sha256": "0200809d6a34a9e205f0c5bf31729916f4ae8f62e175c83f8575fb0f2b53af22",
+          "url": "https://huggingface.co/DuoNeural/Gemma-4-E4B-Abliterated-GGUF/resolve/main/Gemma-4-E4B-Abliterated.Q4_K_M.gguf"
+        }
+      ]
+    },
+    {
+      "id": "gemma-4-12b-abliterated",
+      "name": "Gemma 4 12B",
+      "rank": 3,
+      "tier": "medium",
+      "moe": false,
+      "kv_gb_32k": 2.0,
+      "context": 32768,
+      "abliterated": true,
+      "source": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-GGUF",
+      "description": {
+        "en": "Noticeably smarter. Needs 16 GB of memory or a graphics card with 12 GB.",
+        "ru": "Заметно умнее. Нужно 16 ГБ памяти или видеокарта с 12 ГБ."
+      },
+      "default_quant": "Q4_K",
+      "quants": [
+        {
+          "name": "Q4_K",
+          "file": "Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+          "size": 7381382240,
+          "sha256": "8cfe39c96b966b2bc99d908315404914e9128fb35e134ca36f1a199507d6da6b",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-GGUF/resolve/main/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf"
+        }
+      ]
+    },
+    {
+      "id": "qwen3.8-27b-abliterated",
+      "name": "Qwen3.8 27B",
+      "rank": 5,
+      "tier": "strong",
+      "moe": false,
+      "kv_gb_32k": 2.0,
+      "context": 32768,
+      "abliterated": true,
+      "source": "https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF",
+      "description": {
+        "en": "Strong reasoning. For 24-32 GB graphics cards or Macs with 32 GB and more.",
+        "ru": "Сильные рассуждения. Для видеокарт 24–32 ГБ или Mac с 32 ГБ и больше."
+      },
+      "default_quant": "Q4_K_M",
+      "quants": [
+        {
+          "name": "Q4_K_M",
+          "file": "Qwen3.8-27B-ABLITERATED-Q4_K_M.gguf",
+          "size": 16810716384,
+          "sha256": "5d53637a59cfcd3a4d8354e254ffd44943e5a693da2405a3e228c62962355509",
+          "url": "https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF/resolve/main/Qwen3.8-27B-ABLITERATED-Q4_K_M.gguf"
+        },
+        {
+          "name": "Q5_K_M",
+          "file": "Qwen3.8-27B-ABLITERATED-Q5_K_M.gguf",
+          "size": 19535703264,
+          "sha256": "37e02edc312a35e73eca50ae26d72458f341e17427eeb1724d9927723256c49c",
+          "url": "https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF/resolve/main/Qwen3.8-27B-ABLITERATED-Q5_K_M.gguf"
+        },
+        {
+          "name": "Q6_K",
+          "file": "Qwen3.8-27B-ABLITERATED-Q6_K.gguf",
+          "size": 22431001824,
+          "sha256": "34264197c0188b1b09da05692fcdd4625b7d2231d40b07a4b29836bdb7b4d2a1",
+          "url": "https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF/resolve/main/Qwen3.8-27B-ABLITERATED-Q6_K.gguf"
+        },
+        {
+          "name": "Q8_0",
+          "file": "Qwen3.8-27B-ABLITERATED-Q8_0.gguf",
+          "size": 29047086304,
+          "sha256": "c01b61cf17a2ca61ed1476d0910f652388279fa91f0c223721a391457787cf39",
+          "url": "https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF/resolve/main/Qwen3.8-27B-ABLITERATED-Q8_0.gguf"
+        }
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b-abliterated",
+      "name": "Qwen4 35B-A3B",
+      "rank": 6,
+      "tier": "very_strong",
+      "moe": true,
+      "kv_gb_32k": 0.7,
+      "context": 32768,
+      "abliterated": true,
+      "source": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "description": {
+        "en": "The strongest. Mixture of experts: fast for its size, can run partly on the CPU. 32-64 GB.",
+        "ru": "Самая сильная. Смесь экспертов: быстрая для своего размера, может частично работать на процессоре. 32–64 ГБ."
+      },
+      "default_quant": "Mix-31G",
+      "quants": [
+        {
+          "name": "Mix-31G",
+          "file": "Qwen4-35B-A3B-abliterated-Mix-31G.gguf",
+          "size": 30881001728,
+          "sha256": "****************************************************************",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF/resolve/main/Qwen4-35B-A3B-abliterated-Mix-31G.gguf"
+        },
+        {
+          "name": "Mix-33G",
+          "file": "Qwen4-35B-A3B-abliterated-Mix-33G.gguf",
+          "size": 33102024960,
+          "sha256": "****************************************************************",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF/resolve/main/Qwen4-35B-A3B-abliterated-Mix-33G.gguf"
+        }
+      ]
+    }
+  ]
+}
